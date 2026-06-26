@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Lead Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Client Lead Management System (Mini CRM)</h1>
+</header>
+
+<div class="container">
+
+    <!-- Add Lead Form -->
+    <div class="form-box">
+        <h2>Add New Lead</h2>
+
+        <form id="leadForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Client Name"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email Address"
+                required
+            >
+
+            <input
+                type="text"
+                id="source"
+                placeholder="Lead Source (Website, Instagram, LinkedIn)"
+                required
+            >
+
+            <select id="status">
+
+                <option value="New">New</option>
+
+                <option value="Contacted">Contacted</option>
+
+                <option value="Converted">Converted</option>
+
+            </select>
+
+            <textarea
+                id="notes"
+                rows="4"
+                placeholder="Enter Notes"
+            ></textarea>
+
+            <button type="submit">
+                Save Lead
+            </button>
+
+        </form>
+    </div>
+
+    <!-- Search -->
+    <div class="search-box">
+
+        <input
+            type="text"
+            id="search"
+            placeholder="Search by Name..."
+        >
+
+    </div>
+
+    <!-- Lead Table -->
+
+    <div class="table-box">
+
+        <h2>Lead List</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Name</th>
+
+                    <th>Email</th>
+
+                    <th>Source</th>
+
+                    <th>Status</th>
+
+                    <th>Notes</th>
+
+                    <th>Actions</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="leadTable">
+
+                <!-- Data will come from JavaScript -->
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
